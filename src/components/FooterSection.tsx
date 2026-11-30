@@ -35,7 +35,7 @@ const FooterSection = () => {
                   href="mailto:info@amareacosmetics.com"
                   className="hover:text-soft transition-colors"
                 >
-                  info@amareacosmetics.com
+                  info@amareacosmetics.com<br /><br />+39 3534476658<br />
                 </a>
               </p>
             </div>
