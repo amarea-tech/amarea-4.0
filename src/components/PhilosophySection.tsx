@@ -94,15 +94,6 @@ const PhilosophySection = () => {
                     {v.fullDesc}
                   </p>
                 </motion.div>
-                <div className="absolute top-4 right-4">
-                  <motion.div
-                    animate={{ rotate: isExpanded ? 45 : 0 }}
-                    transition={{ duration: 0.2 }}
-                    className="w-6 h-6 rounded-full bg-primary/10 flex items-center justify-center"
-                  >
-                    <span className="text-primary text-sm font-bold">+</span>
-                  </motion.div>
-                </div>
               </motion.div>
             );
           })}
