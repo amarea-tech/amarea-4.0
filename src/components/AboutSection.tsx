@@ -8,7 +8,7 @@ const stats = [
 
 const AboutSection = () => {
   return (
-    <section id="chi-siamo" className="py-24 md:py-32 bg-background relative overflow-hidden">
+    <section id="chi-siamo" className="py-6 md:py-9 bg-background relative overflow-hidden">
 
 
 

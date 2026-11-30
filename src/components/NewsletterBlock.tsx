@@ -44,7 +44,7 @@ const NewsletterBlock = () => {
 
   return (
     <section id="contatti" className="border-t border-border bg-muted">
-      <div className="max-w-7xl mx-auto px-6 md:px-10 py-20 md:py-28">
+      <div className="max-w-7xl mx-auto px-6 md:px-10 py-6 md:py-9">
         <div className="max-w-2xl mx-auto">
           {/* Content */}
           <div>

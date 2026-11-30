@@ -67,7 +67,7 @@ const ProductsSection = () => {
   const recommended = result ? products.find((p) => p.slug === result) : null;
 
   return (
-    <section id="prodotti" className="py-24 md:py-36 dark-surface bg-surface-dark relative overflow-hidden">
+    <section id="prodotti" className="py-6 md:py-9 dark-surface bg-surface-dark relative overflow-hidden">
       {/* Ambient blurs */}
 
       <div className="container mx-auto px-6 relative">

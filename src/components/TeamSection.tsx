@@ -3,7 +3,7 @@ import { teamMembers } from "@/data/teamData";
 
 const TeamSection = () => {
   return (
-    <section id="team" className="py-24 md:py-32 bg-muted relative overflow-hidden">
+    <section id="team" className="pt-5 pb-6 md:py-9 bg-muted relative overflow-hidden">
       <div className="container mx-auto px-6 relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 30 }}

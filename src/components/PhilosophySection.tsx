@@ -41,7 +41,7 @@ const PhilosophySection = () => {
   const [expandedIndex, setExpandedIndex] = useState<number | null>(null);
 
   return (
-    <section id="filosofia" className="py-24 md:py-32 bg-muted relative overflow-hidden">
+    <section id="filosofia" className="py-6 md:py-9 bg-muted relative overflow-hidden">
 
 
 
