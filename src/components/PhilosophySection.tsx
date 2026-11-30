@@ -10,6 +10,7 @@ const values = [
     fullDesc: "Le nostre formulazioni innovative sono frutto di ricerca scientifica accademica, per risultati visibili e rispettosi della pelle.",
     color: "bg-primary",
     lightBg: "bg-primary/10",
+    expandable: true,
   },
   {
     icon: Recycle,
@@ -18,6 +19,7 @@ const values = [
     fullDesc: "Trasformiamo i sottoprodotti delle aziende agro-alimentari del territorio italiano in nuove risorse, questo è il metodo che c'è dietro alla nostra filosofia: sostenibilità senza sprechi.",
     color: "bg-secondary",
     lightBg: "bg-secondary/10",
+    expandable: true,
   },
   {
     icon: Leaf,
@@ -26,6 +28,7 @@ const values = [
     fullDesc: "Utilizziamo soltanto materie prime di origine vegetale biologiche, appositamente selezionate per ottenere prodotti di altissima qualità.",
     color: "bg-secondary",
     lightBg: "bg-secondary/10",
+    expandable: true,
   },
   {
     icon: Heart,
@@ -34,6 +37,7 @@ const values = [
     fullDesc: "​",
     color: "bg-accent",
     lightBg: "bg-accent/10",
+    expandable: false,
   },
 ];
 
@@ -64,6 +68,7 @@ const PhilosophySection = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {values.map((v, i) => {
             const isExpanded = expandedIndex === i;
+            const canExpand = v.expandable !== false;
             return (
               <motion.div
                 key={v.title}
@@ -71,9 +76,11 @@ const PhilosophySection = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: i * 0.1 }}
-                onClick={() => setExpandedIndex(isExpanded ? null : i)}
-                whileHover={{ scale: 1.03 }}
-                className="group relative p-8 rounded-3xl border border-border bg-card shadow-card hover:border-primary/30 hover:shadow-card-hover cursor-pointer transition-all"
+                onClick={canExpand ? () => setExpandedIndex(isExpanded ? null : i) : undefined}
+                whileHover={canExpand ? { scale: 1.03 } : undefined}
+                className={`group relative p-8 rounded-3xl border border-border bg-card shadow-card hover:border-primary/30 hover:shadow-card-hover transition-all ${
+                  canExpand ? "cursor-pointer" : "cursor-default"
+                }`}
               >
                 <div className={`inline-flex items-center justify-center w-14 h-14 rounded-2xl ${v.lightBg} transition-all duration-500 mb-6`}>
                   <v.icon size={26} strokeWidth={1.5} className="text-foreground transition-colors duration-500" />
