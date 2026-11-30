@@ -3,7 +3,6 @@ import { useLocation } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
-import FloatingPetals from "@/components/FloatingPetals";
 
 const PhilosophySection = lazy(() => import("@/components/PhilosophySection"));
 const ProductsSection = lazy(() => import("@/components/ProductsSection"));
@@ -51,7 +50,6 @@ const Index = () => {
       </Helmet>
       <Navbar />
       <div className="relative">
-        <FloatingPetals />
         <HeroSection />
       </div>
       <Suspense fallback={<div className="min-h-[60vh]" />}>
