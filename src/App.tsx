@@ -2,7 +2,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
+import { BrowserRouter, Routes, Route, useLocation, Navigate } from "react-router-dom";
 import { useEffect, lazy, Suspense } from "react";
 import Index from "./pages/Index";
 import { CartProvider } from "./context/CartContext";
@@ -11,7 +11,6 @@ import CartDrawer from "./components/CartDrawer";
 const ProductPage = lazy(() => import("./pages/ProductPage"));
 const FilieraPage = lazy(() => import("./pages/FilieraPage"));
 const DiconoDiNoiPage = lazy(() => import("./pages/DiconoDiNoiPage"));
-const TeamMemberPage = lazy(() => import("./pages/TeamMemberPage"));
 const CheckoutPage = lazy(() => import("./pages/CheckoutPage"));
 const CheckoutSuccess = lazy(() => import("./pages/CheckoutSuccess"));
 const CheckoutCancel = lazy(() => import("./pages/CheckoutCancel"));
@@ -56,7 +55,7 @@ const App = () => (
               <Route path="/prodotti/:slug" element={<ProductPage />} />
               <Route path="/filiera" element={<FilieraPage />} />
               <Route path="/dicono-di-noi" element={<DiconoDiNoiPage />} />
-              <Route path="/team/:slug" element={<TeamMemberPage />} />
+              <Route path="/team/:slug" element={<Navigate to="/#team" replace />} />
               <Route path="/checkout" element={<CheckoutPage />} />
               <Route path="/checkout/success" element={<CheckoutSuccess />} />
               <Route path="/checkout/cancel" element={<CheckoutCancel />} />

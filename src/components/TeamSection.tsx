@@ -1,9 +1,7 @@
 import { motion } from "framer-motion";
-import { Link } from "react-router-dom";
 import { teamMembers } from "@/data/teamData";
 
 const TeamSection = () => {
-  const flowers = ["🌸", "🌼", "🌺", "🌷", "🌻", "💮", "🌹", "🏵️", "💐"];
   return (
     <section id="team" className="py-24 md:py-32 bg-muted relative overflow-hidden">
 
@@ -27,7 +25,7 @@ const TeamSection = () => {
            </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-4 md:gap-6 max-w-5xl mx-auto">
           {teamMembers.map((member, i) => (
             <motion.div
               key={member.slug}
@@ -35,38 +33,16 @@ const TeamSection = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: i * 0.06 }}
+              className="flex flex-col items-center text-center bg-background rounded-3xl p-5 md:p-6 shadow-card border border-border h-full"
             >
-              <Link
-                to={`/team/${member.slug}`}
-                className="group flex flex-col bg-background rounded-3xl p-6 card-hover shadow-card border border-border hover:border-primary/30 transition-all h-full"
-              >
-                <div className="flex items-center gap-4 mb-4">
-                  <div className="relative shrink-0">
-                    <img
-                      src={member.image}
-                      alt={`${member.name} — ${member.role}, Amarea Cosmetics`}
-                      className="w-16 h-16 rounded-2xl object-cover group-hover:rounded-full transition-all duration-500"
-                    />
-                    <div className="absolute -bottom-1 -right-1 w-5 h-5 flex items-center justify-center text-[14px] leading-none opacity-0 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500">
-                      <span aria-hidden="true">{flowers[i % flowers.length]}</span>
-                    </div>
-                  </div>
-                  <div>
-                    <h3 className="font-display text-lg font-semibold text-foreground">{member.name}</h3>
-                    <p className="font-body text-xs text-primary font-semibold tracking-wide">{member.role}</p>
-                    {member.email && (
-                      <a
-                        href={`mailto:${member.email}`}
-                        onClick={(e) => e.stopPropagation()}
-                        className="font-body text-xs text-primary hover:underline font-semibold break-all"
-                      >
-                        {member.email}
-                      </a>
-                    )}
-                  </div>
-                </div>
-                <p className="font-body text-sm text-muted-foreground leading-relaxed flex-1">{member.shortBio}</p>
-              </Link>
+              <img
+                src={member.image}
+                alt={`${member.name} — ${member.role}, Amarea Cosmetics`}
+                className="w-24 h-24 md:w-32 md:h-32 rounded-full object-cover mb-4"
+                loading="lazy"
+              />
+              <h3 className="font-display text-base md:text-lg font-semibold text-foreground">{member.name}</h3>
+              <p className="font-body text-xs md:text-sm text-primary font-medium tracking-wide mt-1">{member.role}</p>
             </motion.div>
           ))}
         </div>
