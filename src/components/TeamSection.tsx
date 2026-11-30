@@ -96,6 +96,14 @@ const TeamSection = () => {
               </div>
               <h3 className="font-display text-base md:text-lg font-semibold text-foreground">{member.name}</h3>
               <p className="font-body text-xs md:text-sm text-primary font-medium tracking-wide mt-1">{member.role}</p>
+              {member.email && (
+                <a
+                  href={`mailto:${member.email}`}
+                  className="font-body text-xs text-primary hover:underline font-semibold break-all mt-2"
+                >
+                  {member.email}
+                </a>
+              )}
             </motion.div>
           ))}
         </div>

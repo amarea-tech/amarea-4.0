@@ -13,16 +13,71 @@ export interface TeamMember {
   slug: string;
   role: string;
   image: string;
+  email?: string;
 }
 
 export const teamMembers: TeamMember[] = [
-  { name: "Anna Manzella", slug: "anna-manzella", role: "CEO & Cosmetic Formulation Lead", image: annaManzella },
-  { name: "Alessia Luccarini", slug: "alessia-luccarini", role: "Head of Research & Development", image: alessiaLuccarini },
-  { name: "Francesco Mengarelli", slug: "francesco-mengarelli", role: "Finance & Funding Manager", image: francescoMengarelli },
-  { name: "Loredana Rao", slug: "loredana-rao", role: "Marketing & Social Media Manager", image: loredanaRao },
-  { name: "Alida Likey", slug: "alida-likey", role: "Cosmetic Prototyping Specialist", image: alidaLikey },
-  { name: "Alessandra Marmorè", slug: "alessandra-marmore", role: "Legal & Partnership Advisor", image: alessandraMarmore },
-  { name: "Camilla Morresi", slug: "camilla-morresi", role: "Supplier Relations Coordinator", image: camillaMorresi },
-  { name: "Elisabetta Damiani", slug: "elisabetta-damiani", role: "Scientific Advisor", image: elisabettaDamiani },
-  { name: "Tiziana Bacchetti", slug: "tiziana-bacchetti", role: "Scientific Advisor", image: tizianaBacchetti },
+  {
+    name: "Dott.ssa Anna Manzella",
+    slug: "anna-manzella",
+    role: "CEO & Cosmetic Formulation Lead",
+    image: annaManzella,
+    email: "anna.manzella@amareacosmetics.it",
+  },
+  {
+    name: "Dott.ssa Alessia Luccarini",
+    slug: "alessia-luccarini",
+    role: "Head of Research & Development",
+    image: alessiaLuccarini,
+    email: "alessia.luccarini@amareacosmetics.it",
+  },
+  {
+    name: "Dott. Francesco Mengarelli",
+    slug: "francesco-mengarelli",
+    role: "Finance & Funding Manager",
+    image: francescoMengarelli,
+    email: "francesco.mengarelli@amareacosmetics.it",
+  },
+  {
+    name: "Dott.ssa Loredana Rao",
+    slug: "loredana-rao",
+    role: "Marketing & Social Media Manager",
+    image: loredanaRao,
+    email: "loredana.rao@amareacosmetics.it",
+  },
+  {
+    name: "Dott.ssa Alida Likey",
+    slug: "alida-likey",
+    role: "Cosmetic Prototyping Specialist",
+    image: alidaLikey,
+    email: "alida.likey@amareacosmetics.it",
+  },
+  {
+    name: "Avv. Alessandra Marmorè",
+    slug: "alessandra-marmore",
+    role: "Legal & Partnership Advisor",
+    image: alessandraMarmore,
+    email: "alessandramarmore@outlook.it",
+  },
+  {
+    name: "Prof.ssa Camilla Morresi",
+    slug: "camilla-morresi",
+    role: "Supplier Relations Coordinator",
+    image: camillaMorresi,
+    email: "c.morresi@unilink.it",
+  },
+  {
+    name: "Prof.ssa Elisabetta Damiani",
+    slug: "elisabetta-damiani",
+    role: "Scientific Advisor",
+    image: elisabettaDamiani,
+    email: "e.damiani@univpm.it",
+  },
+  {
+    name: "Prof.ssa Tiziana Bacchetti",
+    slug: "tiziana-bacchetti",
+    role: "Scientific Advisor",
+    image: tizianaBacchetti,
+    email: "t.bacchetti@staff.univpm.it",
+  },
 ];
